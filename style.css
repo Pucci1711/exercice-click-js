@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1a1a2e;
+  font-family: Arial, sans-serif;
+  color: #eee;
+}
+
+#game {
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#description {
+  font-size: 1.1rem;
+  color: #aaa;
+  margin-bottom: 2rem;
+}
+
+/* --- Bouton Démarrer --- */
+
+#start-btn {
+  padding: 14px 40px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #e94560;
+  color: #fff;
+  transition: background-color 0.2s;
+}
+
+#start-btn:hover {
+  background-color: #c73650;
+}
+
+/* --- Zone de clic (sera ajoutée en JS) --- */
+
+#zone-click {
+  width: 300px;
+  height: 300px;
+  margin: 0 auto;
+  background-color: #e94560;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  user-select: none;
+  transition: transform 0.05s;
+}
+
+#zone-click:active {
+  transform: scale(0.95);
+}
+
+/* --- Score (sera ajouté en JS) --- */
+
+#score {
+  display: block;
+  margin-top: 1.5rem;
+  font-size: 2rem;
+  font-weight: bold;
+}
